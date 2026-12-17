@@ -1,6 +1,7 @@
 fastapi
 uvicorn
-langchain
 langchain-google-genai
 python-dotenv
 pydantic
+mangum
+boto3

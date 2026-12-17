@@ -25,3 +25,8 @@ venv/
 .env
 __pycache__/
 *.log
+.npm-cache/
+.pip-cache/
+.lambda-package/
+frontend/amplify_outputs.json
+frontend/.amplify/

@@ -1,5 +1,7 @@
 # Deployment Guide for Horror Script Generator
 
+For AWS Amplify full-stack deployment, see [DEPLOYMENT_AMPLIFY.md](DEPLOYMENT_AMPLIFY.md). The instructions below describe local or self-managed hosting.
+
 This guide provides step-by-step instructions to deploy the Horror Script Generator application, including both the Python FastAPI backend and the React frontend.
 
 ## Prerequisites
@@ -47,7 +49,7 @@ The backend is a FastAPI application that serves the AI generation logic.
         cp .env.example .env
         ```
         *(On Windows, just copy and rename the file)*
-    - Open `.env` and set your `GOOGLE_API_KEY`.
+    - Open `.env` and set your `GEMINI_API_KEY`.
 
 6.  **Run the Server:**
     for development:
